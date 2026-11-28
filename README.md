@@ -29,6 +29,24 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🌙 [Lunaris Dock](https://github.com/Dosash/lunaris-dock)
+Панель запуска и меню приложений для Windows 11. Перетащите ярлык на панель, чтобы закрепить его, или найдите программу через поиск. Приложения можно разложить по папкам и выбрать, на каких мониторах показывать панель.
+
+`C#` · `.NET Framework` · [Скачать для Windows 11 x64](https://github.com/Dosash/lunaris-dock/releases/latest)
+
+</td>
+<td width="50%" valign="top">
+
+### 🖥️ [PVE Desk](https://github.com/Dosash/pve-desk)
+Клиент Proxmox VE для Windows. В одном окне видно, как загружен сервер и сколько места осталось в хранилищах. Отсюда же можно перезапустить виртуальную машину, создать LXC-контейнер и открыть его консоль.
+
+`Electron` · `Proxmox VE` · [Скачать для Windows x64](https://github.com/Dosash/pve-desk/releases/latest)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🍎 [Slovo — переводчик для macOS](https://github.com/Dosash/Translator-for-macOS)
 Переводчик в строке меню: онлайн через Google без API-ключей или полностью офлайн через Apple Translation. Горячие клавиши, 12 языков, стеклянные темы.
 
@@ -142,7 +160,7 @@
 - `telegram_post.html` — отправка постов в Telegram-каналы без бэкенда
 - `404.html` — страница ошибки
 - `style.css`, `app.js`, `favicon.svg`, `og-image.png` — стили, скрипты, иконка и превью для ссылок
-- `assets/projects/` — иконки приложений для карточек проектов
+- `assets/projects/` — иконки и скриншоты приложений для карточек проектов
 
 **Папки**
 

@@ -564,6 +564,7 @@ a:hover { color: var(--sage); text-decoration-color: currentColor; }
 .card--pi,
 .card--kupim,
 .card--roulette { grid-column: span 2; }
+.card--desktop,
 .card--ads,
 .card--channel { grid-column: span 3; }
 .card--panel,
@@ -586,6 +587,14 @@ a:hover { color: var(--sage); text-decoration-color: currentColor; }
 .card--panel .mock,
 .card--post .mock { flex: 1 1 48%; }
 .card-desc code { font-family: var(--font-mono); font-size: 0.9em; }
+
+.project-screenshot {
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
 
 .card-text { display: flex; flex-direction: column; }
 .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
@@ -1022,6 +1031,7 @@ a:hover { color: var(--sage); text-decoration-color: currentColor; }
   .card--slovo,
   .card--panel,
   .card--post { grid-column: span 2; }
+  .card--desktop,
   .card--win,
   .card--ads,
   .card--channel,
@@ -1032,6 +1042,7 @@ a:hover { color: var(--sage); text-decoration-color: currentColor; }
 
 @media (max-width: 700px) {
   .bento { grid-template-columns: minmax(0, 1fr); }
+  .card--desktop,
   .card--slovo,
   .card--win,
   .card--pi,
